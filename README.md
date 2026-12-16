@@ -13,9 +13,6 @@
   <a href="mailto:ljtoledo222@gmail.com">
     <img src="https://img.shields.io/badge/Email-ljtoledo222%40gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
   </a>
-  <a href="https://wa.me/5491156911720">
-    <img src="https://img.shields.io/badge/WhatsApp-%2B54%2011%205691--1720-25D366?style=for-the-badge&logo=whatsapp&logoColor=white" alt="WhatsApp" />
-  </a>
   <a href="https://www.google.com/maps/place/Lomas+de+Zamora,+Buenos+Aires">
     <img src="https://img.shields.io/badge/Lomas%20de%20Zamora-Argentina-0EA5E9?style=for-the-badge&logo=googlemaps&logoColor=white" alt="Ubicación" />
   </a>
@@ -169,9 +166,6 @@ Mi diferencial está en unir ambos mundos: entiendo la red desde Capa 2/3, FTTH/
   <p>¿Tenés un proyecto de infraestructura, automatización de red o desarrollo web? ¡Hablemos!</p>
   <a href="mailto:ljtoledo222@gmail.com">
     <img src="https://img.shields.io/badge/Email-ljtoledo222%40gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
-  </a>
-  <a href="https://wa.me/5491156911720">
-    <img src="https://img.shields.io/badge/WhatsApp-%2B54%2011%205691--1720-25D366?style=for-the-badge&logo=whatsapp&logoColor=white" alt="WhatsApp" />
   </a>
   <a href="https://github.com/Luciano-Joaquin-Toledo">
     <img src="https://img.shields.io/badge/GitHub-Luciano--Joaquin--Toledo-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
