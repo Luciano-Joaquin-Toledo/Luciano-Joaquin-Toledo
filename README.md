@@ -13,8 +13,8 @@
   <a href="mailto:ljtoledo222@gmail.com">
     <img src="https://img.shields.io/badge/Email-ljtoledo222%40gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
   </a>
-  <a href="https://www.google.com/maps/place/Lomas+de+Zamora,+Buenos+Aires">
-    <img src="https://img.shields.io/badge/Lomas%20de%20Zamora-Argentina-0EA5E9?style=for-the-badge&logo=googlemaps&logoColor=white" alt="Ubicación" />
+  <a href="https://www.google.com/maps/place/Buenos+Aires,+Argentina">
+    <img src="https://img.shields.io/badge/Buenos%20Aires-Argentina-0EA5E9?style=for-the-badge&logo=googlemaps&logoColor=white" alt="Ubicación" />
   </a>
   <a href="https://github.com/Luciano-Joaquin-Toledo">
     <img src="https://img.shields.io/badge/GitHub-Luciano--Joaquin--Toledo-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
